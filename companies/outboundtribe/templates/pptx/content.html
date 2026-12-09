@@ -1,0 +1,51 @@
+<!--
+  Outbound Tribe · content slide (1920×1080, 16:9). Visible frame only; the slide body is
+  composed at render time. Anchors and placeholders follow clients/_default/templates.
+  Reads tokens.css; no photography (00d P1): image anchors stay, hidden.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Outbound Tribe · content</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1920px; height: 1080px; position: relative; overflow: hidden;
+         font-family: var(--font-body); }
+  .hidden-anchor { display: none; }
+  .label { font-family: var(--font-label); font-weight: 600; font-size: 20pt;
+           letter-spacing: var(--tracking-label); text-transform: uppercase; }
+  .trail { display: block; width: 68px; height: 32px; margin-top: 28px;
+    background:
+      radial-gradient(circle at 6px 16px, var(--motif-color) 5.2px, transparent 6.4px),
+      radial-gradient(circle at 26px 16px, var(--motif-color) 9.2px, transparent 10.4px),
+      radial-gradient(circle at 52px 16px, var(--motif-color) 13.2px, transparent 14.4px); }
+  .canvas { background: var(--canvas-bg); color: var(--canvas-fg); }
+  .canvas::before { content: ''; position: absolute; inset: 0;
+    background: url('../../assets/svg/pattern-tile-navy.svg') repeat; background-size: 330px 240px;
+    -webkit-mask-image: var(--pattern-mask); mask-image: var(--pattern-mask); }
+
+  body { background: var(--color-background); color: var(--color-text); }
+  .content-header { position: absolute; left: 120px; right: 120px; top: 96px; }
+  .content-eyebrow { color: var(--color-text-light); margin-bottom: 16px; }
+  .content-title { font-family: var(--font-heading); font-weight: 600; font-size: 48pt; line-height: 1.15; margin: 0; }
+  .content-body { position: absolute; left: 120px; right: 120px; top: 330px; bottom: 140px;
+                  font-size: 22pt; line-height: 1.5; }
+  .content-footer-slot { position: absolute; left: 0; right: 0; bottom: 0; height: 96px; }
+
+</style>
+</head>
+<body>
+  <div class="content-header">
+    <div class="label content-eyebrow" data-anchor="content.eyebrow"></div>
+    <h1 class="content-title" data-anchor="content.title"></h1>
+    <span class="trail" aria-hidden="true"></span>
+  </div>
+  <div class="content-body" data-anchor="content.body"></div>
+  <div class="content-footer-slot" data-include="footer-bar.html"></div>
+</body>
+</html>

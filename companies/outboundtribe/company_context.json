@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "generatedFrom": {
+    "profileSha": "86dcb68386216147d84220c604c9c352e168ff90d79b96bfc10ad9374205c452",
+    "peopleSha": "2630bae42ab1c5a1bbcdfd99c200ba0c9afac0c2d776e544a43740ed34f9f4eb",
+    "compiler": "1.0"
+  },
+  "company": {
+    "name": "Outbound Tribe",
+    "displayName": "Outbound Tribe",
+    "description": "Outbound Tribe builds outbound engines B2B companies own, and coaches their teams to run them.",
+    "tagline": "We build the engine. You own the pipeline.",
+    "website": "https://outboundtribe.com",
+    "publicContact": {
+      "website": "https://outboundtribe.com"
+    }
+  },
+  "people": [
+    {
+      "id": "zach",
+      "name": "Zach Hassanali",
+      "title": "Advisor"
+    },
+    {
+      "id": "william",
+      "name": "William Masquelier",
+      "title": "Co-founder"
+    }
+  ],
+  "redactions": [
+    "personal contact (email / phone)"
+  ]
+}

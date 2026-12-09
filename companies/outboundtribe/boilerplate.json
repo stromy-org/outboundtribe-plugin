@@ -1,0 +1,30 @@
+{
+  "$schema": "../../schema/boilerplate.schema.json",
+  "$comment": "Outbound Tribe fixed strings (Phase 5, 2026-11-18). Legal line is the trading name only (William, 2026-11-16); no trademark clause while the mark is unregistered; 'powered by Stromy' sits in footers and the about page only (00c settled). Company facts and the about text live in profile.json.",
+  "version": "1.0",
+  "website": "outboundtribe.com",
+  "footer": {
+    "show": true,
+    "left": "Outbound Tribe · powered by Stromy",
+    "center": "",
+    "right": "{page} / {pages}",
+    "deck": "Outbound Tribe · powered by Stromy · {{page}} / {{pages}}",
+    "doc": "Outbound Tribe · powered by Stromy"
+  },
+  "legal": {
+    "copyright": "© {{year}} Outbound Tribe",
+    "trademark": "",
+    "disclaimer": ""
+  },
+  "deck": {
+    "coverFooter": "outboundtribe.com",
+    "closingTagline": "Join the tribe.",
+    "agendaTitle": "Agenda"
+  },
+  "sign_off": {
+    "default_en": "Cheers,"
+  },
+  "contact_block": {
+    "default_en": "Outbound Tribe · outboundtribe.com"
+  }
+}

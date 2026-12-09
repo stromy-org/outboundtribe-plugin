@@ -1,0 +1,50 @@
+<!--
+  Outbound Tribe · closing (1920×1080, 16:9). Visible frame only; the slide body is
+  composed at render time. Anchors and placeholders follow clients/_default/templates.
+  Reads tokens.css; no photography (00d P1): image anchors stay, hidden.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Outbound Tribe · closing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1920px; height: 1080px; position: relative; overflow: hidden;
+         font-family: var(--font-body); }
+  .hidden-anchor { display: none; }
+  .label { font-family: var(--font-label); font-weight: 600; font-size: 20pt;
+           letter-spacing: var(--tracking-label); text-transform: uppercase; }
+  .trail { display: block; width: 68px; height: 32px; margin-top: 28px;
+    background:
+      radial-gradient(circle at 6px 16px, var(--motif-color) 5.2px, transparent 6.4px),
+      radial-gradient(circle at 26px 16px, var(--motif-color) 9.2px, transparent 10.4px),
+      radial-gradient(circle at 52px 16px, var(--motif-color) 13.2px, transparent 14.4px); }
+  .canvas { background: var(--canvas-bg); color: var(--canvas-fg); }
+  .canvas::before { content: ''; position: absolute; inset: 0;
+    background: url('../../assets/svg/pattern-tile-navy.svg') repeat; background-size: 330px 240px;
+    -webkit-mask-image: var(--pattern-mask); mask-image: var(--pattern-mask); }
+
+  .closing-logo { position: absolute; top: 88px; left: 120px; height: 88px; z-index: 2; }
+  .closing-tagline { position: absolute; left: 120px; right: 760px; top: 340px; z-index: 2; margin: 0;
+                     font-family: var(--font-heading); font-weight: 600; font-size: 72pt; line-height: 1.1; }
+  .cta { position: absolute; left: 120px; top: 640px; z-index: 2; background: var(--btn-bg); color: var(--btn-fg);
+         font-family: var(--font-label); font-weight: 600; font-size: 22pt; padding: 22px 40px;
+         border-radius: var(--btn-radius); }
+  .closing-contact { position: absolute; left: 120px; bottom: 96px; z-index: 2; font-size: 20pt; color: #E4E6EA; }
+
+</style>
+</head>
+<body class="canvas">
+  <div class="hidden-anchor" data-anchor="closing.heroImage"></div>
+  <div class="hidden-anchor" data-anchor="closing.overlay"></div>
+  <img class="closing-logo" data-anchor="closing.logo" src="../../logos/logo-white.svg" alt="{{client}}">
+  <h1 class="closing-tagline" data-anchor="closing.tagline">{{deck.closingTagline}}</h1>
+  <div class="cta">Join the tribe</div>
+  <div class="closing-contact" data-anchor="closing.contact">{{email}} · {{website}}</div>
+</body>
+</html>

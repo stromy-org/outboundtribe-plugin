@@ -9,5 +9,8 @@
   },
   "repository": "https://github.com/stromy-org/outboundtribe-plugin",
   "license": "UNLICENSED",
-  "keywords": []
+  "keywords": [],
+  "skills": [
+    "./.claude-plugin/skills"
+  ]
 }

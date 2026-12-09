@@ -1,0 +1,47 @@
+<!--
+  Outbound Tribe · footer bar (1920×1080, 16:9). Visible frame only; the slide body is
+  composed at render time. Anchors and placeholders follow clients/_default/templates.
+  Reads tokens.css; no photography (00d P1): image anchors stay, hidden.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Outbound Tribe · footer bar</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1920px; height: 1080px; position: relative; overflow: hidden;
+         font-family: var(--font-body); }
+  .hidden-anchor { display: none; }
+  .label { font-family: var(--font-label); font-weight: 600; font-size: 20pt;
+           letter-spacing: var(--tracking-label); text-transform: uppercase; }
+  .trail { display: block; width: 68px; height: 32px; margin-top: 28px;
+    background:
+      radial-gradient(circle at 6px 16px, var(--motif-color) 5.2px, transparent 6.4px),
+      radial-gradient(circle at 26px 16px, var(--motif-color) 9.2px, transparent 10.4px),
+      radial-gradient(circle at 52px 16px, var(--motif-color) 13.2px, transparent 14.4px); }
+  .canvas { background: var(--canvas-bg); color: var(--canvas-fg); }
+  .canvas::before { content: ''; position: absolute; inset: 0;
+    background: url('../../assets/svg/pattern-tile-navy.svg') repeat; background-size: 330px 240px;
+    -webkit-mask-image: var(--pattern-mask); mask-image: var(--pattern-mask); }
+
+  body { height: 96px; background: var(--color-background); color: var(--color-text-light); }
+  .footer-bar { position: absolute; inset: 0 120px; display: flex; align-items: center;
+                justify-content: space-between; border-top: 1px solid var(--motif-line-color);
+                font-size: 13pt; }
+  .footer-bar .logo { height: 30px; }
+
+</style>
+</head>
+<body>
+  <div class="footer-bar">
+    <img class="logo" data-anchor="footer.logo" src="../../logos/logo-horizontal.svg" alt="Outbound Tribe">
+    <span class="center" data-anchor="footer.center">{{confidentiality.text}}</span>
+    <span class="right" data-anchor="footer.right">{{page}} / {{pages}}</span>
+  </div>
+</body>
+</html>
