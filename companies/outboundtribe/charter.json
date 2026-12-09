@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "name": "Outbound Tribe",
+  "meta": {
+    "status": "active",
+    "tier": "producer",
+    "slug": "outboundtribe",
+    "displayName": "Outbound Tribe",
+    "industry": "Managed B2B outbound and lead generation",
+    "_note": "Mode C build around Zach's 2024 logo. Strategy and identity decided on boards 00c-review (2026-11-15) and 00d-elements (2026-11-16), both answered by Zach; design system added in Phase 3 (2026-11-16). Tier producer since Phase 3; Templates, boilerplate and the brand book landed 2026-11-18 (00e answered by Zach); William signed the brand off 2026-12-09: status active (PRJ-PLAN-058 T1). meta.imagery none = Zach's P1 pick on 00d: no photography, the brand leans on the formation element, colour and type.",
+    "tagline": "We build the engine. You own the pipeline.",
+    "decisions": {
+      "palette": "Paper first (00c C2): paper ground, navy type, red the only loud colour. Navy canvas for hero, slides and social (00c K1). Deep teal secondary (00d S4) is a supporting voice for charts, tags and highlights, never a button or link. Red #EE2E24 is 3.8:1 on paper: use it for the mark, the lead dot, large type and highlights, not for body-size text. State colours all pass 4.5:1 on paper; error is a deeper red than the brand red so it never reads as branding. Sand is a fill only (1.7:1, never a mark or text).",
+      "imagery": "No photography (00d P1, Zach 2026-11-16): meta.imagery none.",
+      "typography": "Poppins only (00c B1/L1): 400 text, 600 headings and labels; sentence-case headings (00c H1), spaced-capital labels."
+    },
+    "imagery": "none",
+    "domain": "outboundtribe.com"
+  },
+  "colors": {
+    "primary": "#222832",
+    "secondary": "#1F6F6B",
+    "background": "#F7F5F1",
+    "text": "#222832",
+    "backgroundAlt": "#ECE8E1",
+    "accent": "#EE2E24",
+    "textLight": "#656A73",
+    "border": "#8A8F98",
+    "success": "#2E7D4F",
+    "warning": "#A15C07",
+    "error": "#B42318",
+    "info": "#2F5D8A",
+    "accentHover": "#CC2219",
+    "primaryAlt": "#343B47",
+    "sand": "#CDBA9A"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Poppins",
+      "weight": 600,
+      "embedFamily": "Poppins",
+      "fallbackStack": [
+        "Arial",
+        "Helvetica",
+        "sans-serif"
+      ],
+      "webSafe": "Arial",
+      "_note": "Measured: the outlined wordmark matches Poppins SemiBold (ink width / cap height 7.057 vs 7.059).",
+      "fallback": "Arial, Helvetica, sans-serif",
+      "rightsStatus": "approved",
+      "license": "OFL-1.1"
+    },
+    "body": {
+      "family": "Poppins",
+      "embedFamily": "Poppins",
+      "fallbackStack": [
+        "Arial",
+        "Helvetica",
+        "sans-serif"
+      ],
+      "webSafe": "Arial",
+      "_note": "Zach's 00c pick B1: Poppins everywhere, the logo's face; 400 for text, 600 for emphasis. OFL-1.1 (fonts/OFL-Poppins.txt).",
+      "weight": 400,
+      "fallback": "Arial, Helvetica, sans-serif",
+      "rightsStatus": "approved",
+      "license": "OFL-1.1"
+    },
+    "label": {
+      "family": "Poppins",
+      "embedFamily": "Poppins",
+      "weight": 600,
+      "case": "upper",
+      "tracking": "0.12em",
+      "fallbackStack": [
+        "Arial",
+        "Helvetica",
+        "sans-serif"
+      ],
+      "fallback": "Arial, Helvetica, sans-serif",
+      "webSafe": "Arial",
+      "rightsStatus": "approved",
+      "license": "OFL-1.1"
+    },
+    "googleFontsImport": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap"
+  },
+  "logo": {
+    "clearSpace": {
+      "ratio": 1.0,
+      "unit": "the front disc",
+      "_note": "x = the front disc, which spans the full height of the logo artwork (viewBox height 207.6 = disc diameter)"
+    },
+    "primary": "logos/logo.svg",
+    "png": "logos/logo.png",
+    "white": "logos/logo-white.svg",
+    "whitePng": "logos/logo-white.png",
+    "dark": "logos/logo-dark.svg",
+    "darkPng": "logos/logo-dark.png",
+    "mono": "logos/logo-mono.svg",
+    "monoPng": "logos/logo-mono.png",
+    "monoWhite": "logos/logo-mono-white.svg",
+    "monoWhitePng": "logos/logo-mono-white.png",
+    "favicon_180": "logos/favicon-180.png",
+    "favicon_192": "logos/favicon-192.png",
+    "horizontal": "logos/logo-horizontal.svg",
+    "horizontalPng": "logos/logo-horizontal.png",
+    "horizontalWhite": "logos/logo-horizontal-white.svg",
+    "horizontalWhitePng": "logos/logo-horizontal-white.png",
+    "centred": "logos/logo-centred.svg",
+    "centredPng": "logos/logo-centred.png",
+    "centredWhite": "logos/logo-centred-white.svg",
+    "centredWhitePng": "logos/logo-centred-white.png",
+    "trailing": "logos/logo-trailing.svg",
+    "trailingPng": "logos/logo-trailing.png",
+    "trailingWhite": "logos/logo-trailing-white.svg",
+    "trailingWhitePng": "logos/logo-trailing-white.png",
+    "wordmark": "logos/wordmark.svg",
+    "wordmarkPng": "logos/wordmark.png",
+    "wordmarkWhite": "logos/wordmark-white.svg",
+    "wordmarkWhitePng": "logos/wordmark-white.png",
+    "mark": "logos/mark.svg",
+    "markPng": "logos/mark.png",
+    "markWhite": "logos/mark-white.svg",
+    "markWhitePng": "logos/mark-white.png",
+    "_note": "2026 artwork redrawn from Zach's 2024 file without the ® (off until registered; as supplied: .build-history/source/2024-logo-as-supplied.svg). Default arrangement = primary, the 2024 stacked layout (00d L1, Zach 2026-11-16): navy name and red mark on light grounds; white = white name, red mark, for the navy canvas; dark/mono/monoWhite are one-colour. Other arrangements keep their own keys. Icon = favicon.svg, red mark on a navy tile (00d F1), rendered at 16/32/48/180/192/512.",
+    "favicon": "logos/favicon.svg",
+    "favicon_16": "logos/favicon-16.png",
+    "favicon_32": "logos/favicon-32.png",
+    "favicon_48": "logos/favicon-48.png",
+    "favicon_512": "logos/favicon-512.png"
+  },
+  "expression": {
+    "principles": [
+      "Paper first: pages, documents and email sit on warm paper #F7F5F1 with navy type; the navy canvas is for heroes, slides and social.",
+      "Red is the one loud colour: the mark, the lead dot of the formation, a highlight in a chart. Never a button fill, never body text.",
+      "Teal supports, it never leads: charts, tags and highlights only, so red keeps its job.",
+      "One family, two weights: Poppins 400 for reading, 600 for headings and labels; headings in sentence case, labels in spaced capitals.",
+      "The dot trail marks a title; the formation marks a surface and stays off the text: it fills the far side of a hero or a text-free band, never sits behind words.",
+      "No photos: colour fields, the formation and big type do the work a stock photo would."
+    ],
+    "antiPatterns": [
+      "Tribal or indigenous imagery of any kind (feathers, totems, masks, tribal patterns); the tribe is a crew drawn from the mark's dots.",
+      "A red button or red body text: red is reserved for the mark, the lead dot and highlights.",
+      "Stock photography of handshakes, headsets or people pointing at screens.",
+      "Gradients or glows on navy or paper; fields stay flat.",
+      "A dot trail that shrinks, points left, is rotated or uses more than three dots.",
+      "All-caps headings: headings are sentence case, only labels are capitals.",
+      "The ® on the logo before the name is registered."
+    ],
+    "visual_grammar": {
+      "headings": {
+        "cssTokens": {
+          "--heading-transform": "none",
+          "--heading-tracking": "0em",
+          "--heading-weight": "600"
+        },
+        "status": "approved",
+        "source": "brand board 00c-review (2026-11-15)"
+      },
+      "backgrounds": {
+        "cssTokens": {
+          "--canvas-bg": "#222832",
+          "--canvas-fg": "#FFFFFF",
+          "--accent-text": "#EE2E24"
+        },
+        "spec": {
+          "canvasBg": "#222832",
+          "canvasFg": "#FFFFFF"
+        },
+        "status": "approved",
+        "source": "brand board 00c-review (2026-11-15)"
+      },
+      "motifs": {
+        "spec": {
+          "svg": "<svg viewBox=\"0 0 40 40\" width=\"40\" height=\"40\"><circle cx=\"8\" cy=\"20\" r=\"3\" fill=\"currentColor\"/><circle cx=\"18\" cy=\"20\" r=\"5\" fill=\"currentColor\"/><circle cx=\"31\" cy=\"20\" r=\"7\" fill=\"currentColor\"/></svg>",
+          "placement": "mp-rule"
+        },
+        "status": "approved",
+        "source": "brand board 00d-elements (2026-11-16)",
+        "cssTokens": {
+          "--motif-scale": "1",
+          "--motif-opacity": "1"
+        },
+        "assets": [
+          "assets/svg/motif-dot-trail.svg",
+          "assets/svg/divider-full.svg",
+          "assets/svg/divider-short.svg"
+        ],
+        "tokens": [
+          "--motif-scale",
+          "--motif-opacity",
+          "--motif-line-weight"
+        ]
+      },
+      "buttons": {
+        "cssTokens": {
+          "--btn-bg": "#FFFFFF",
+          "--btn-fg": "#222832",
+          "--btn-radius": "4px"
+        },
+        "status": "approved",
+        "source": "brand board 00c-review (2026-11-15)"
+      },
+      "iconography": {
+        "cssTokens": {
+          "--icon-stroke": "1.5",
+          "--icon-cap": "square",
+          "--icon-join": "miter",
+          "--icon-fill": "none"
+        },
+        "spec": {
+          "stroke": 1.5,
+          "cap": "square",
+          "join": "miter",
+          "fill": "none"
+        },
+        "status": "approved",
+        "source": "brand board 00c-review (2026-11-15)"
+      },
+      "patterns": {
+        "spec": {
+          "image": "url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%22160%22%20viewBox%3D%220%200%20220%20160%22%3E%3Ccircle%20cx%3D%2290.0%22%20cy%3D%2250.0%22%20r%3D%225%22%20fill%3D%22%23EE2E24%22%20fill-opacity%3D%221%22%2F%3E%3Ccircle%20cx%3D%2274.0%22%20cy%3D%2239.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2274.0%22%20cy%3D%2261.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2258.0%22%20cy%3D%2228.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2258.0%22%20cy%3D%2272.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2242.0%22%20cy%3D%2217.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2242.0%22%20cy%3D%2283.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22200.0%22%20cy%3D%22130.0%22%20r%3D%224.0%22%20fill%3D%22%23EE2E24%22%20fill-opacity%3D%221%22%2F%3E%3Ccircle%20cx%3D%22187.2%22%20cy%3D%22121.2%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22187.2%22%20cy%3D%22138.8%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22174.4%22%20cy%3D%22112.4%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22174.4%22%20cy%3D%22147.6%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22161.6%22%20cy%3D%22103.6%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22161.6%22%20cy%3D%22156.4%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3C%2Fsvg%3E')"
+        },
+        "cssTokens": {
+          "--pattern-size": "220px 160px"
+        },
+        "status": "approved",
+        "source": "brand board 00d-elements (2026-11-16)",
+        "assets": [
+          "assets/svg/pattern-tile.svg",
+          "assets/svg/pattern-tile-navy.svg",
+          "assets/svg/motif-formation.svg"
+        ]
+      },
+      "elevation": {
+        "cssTokens": {
+          "--shadow": "0 8px 24px #22283214",
+          "--radius": "8px"
+        },
+        "status": "approved",
+        "source": "brand board 00d-elements (2026-11-16)"
+      },
+      "grid": {
+        "status": "approved",
+        "required": false,
+        "evidence": {
+          "tier": "derived",
+          "source": "Phase 3 design system (agent, under the operator's 2026-11-15 delegation)"
+        },
+        "spec": {
+          "columns": 12,
+          "contentMax": "1200px",
+          "readingWidth": "68ch",
+          "gutter": "24px",
+          "pageMargin": "clamp(16px, 5vw, 64px)",
+          "sectionSpacing": "clamp(56px, 9vw, 112px)",
+          "alignment": "left-aligned text; the title trail hangs from the title's left edge",
+          "phone": "one column, 16px margins"
+        },
+        "cssTokens": {
+          "--grid-columns": "12",
+          "--content-max": "1200px",
+          "--reading-width": "68ch",
+          "--gutter": "24px",
+          "--page-margin": "clamp(16px, 5vw, 64px)",
+          "--section-space": "clamp(56px, 9vw, 112px)"
+        }
+      },
+      "gradients": {
+        "status": "approved",
+        "required": false,
+        "evidence": {
+          "tier": "derived",
+          "source": "Phase 3 design system (agent, under the operator's 2026-11-15 delegation)"
+        },
+        "spec": {
+          "policy": "none: flat navy and paper fields; depth comes from the soft card lift only"
+        },
+        "cssTokens": {
+          "--gradient": "none"
+        }
+      },
+      "photo": {
+        "status": "n-a",
+        "required": false,
+        "evidence": {
+          "tier": "derived",
+          "source": "00d-elements P1 No photos (Zach, 2026-11-16; note 'maybe not')"
+        },
+        "spec": {
+          "policy": "no photography; meta.imagery none. Revisit only if Zach sends own-crew photos."
+        }
+      },
+      "motion": {
+        "status": "approved",
+        "required": false,
+        "evidence": {
+          "tier": "derived",
+          "source": "Phase 3 design system (agent, under the operator's 2026-11-15 delegation)"
+        },
+        "spec": {
+          "behaviors": [
+            {
+              "name": "trail-step",
+              "trigger": "section title enters view",
+              "desc": "the three dots appear one after another, left to right, 120ms apart"
+            },
+            {
+              "name": "formation-settle",
+              "trigger": "hero or cover load",
+              "desc": "followers slide 8px into the V behind the lead dot over 400ms, once"
+            },
+            {
+              "name": "card-lift",
+              "trigger": "hover or focus",
+              "desc": "card rises 2px and the shadow deepens"
+            }
+          ],
+          "ambient": "none: nothing loops",
+          "reducedMotion": "all movement off; elements appear in place"
+        },
+        "cssTokens": {
+          "--ease-out": "cubic-bezier(.2,.7,.2,1)",
+          "--dur-fast": "160ms",
+          "--dur-base": "240ms",
+          "--dur-slow": "400ms",
+          "--trail-stagger": "120ms"
+        }
+      }
+    },
+    "source": "co_created",
+    "confidence": "approved",
+    "status": "approved",
+    "visualAxes": {
+      "density": "balanced",
+      "contrast": "high",
+      "symmetry": "controlled-asymmetry",
+      "geometry": "rounded",
+      "typeExpression": "systematic",
+      "imageTreatment": {
+        "value": "abstract",
+        "note": "no photography (00d P1); the formation and colour fields carry imagery"
+      },
+      "motifProminence": "accent",
+      "colorRhythm": "dark-light-indexed",
+      "ornament": "restrained",
+      "energy": "restrained",
+      "depth": {
+        "value": "layered",
+        "note": "one soft card lift (00d R2) over flat fields"
+      },
+      "materiality": [
+        "matte"
+      ],
+      "continuity": "on-interaction"
+    },
+    "signatureElements": [
+      "The 2024 mark: a red disc stepping forward out of two crescents.",
+      "The dot trail (three dots growing forward) under every section title.",
+      "The formation: a V of dots with the red one leading, on navy covers and banners.",
+      "Warm paper pages with navy type; flat navy hero canvas with white type.",
+      "Poppins SemiBold sentence-case headings, the face of the wordmark."
+    ],
+    "typography": {
+      "smallTitle": {
+        "face": "Poppins",
+        "case": "upper",
+        "tracking": "0.12em",
+        "weight": 600,
+        "marker": "none"
+      }
+    },
+    "evidence": [
+      {
+        "path": "clients/outboundtribe/.build-history/boards/00c-review.picks.json",
+        "kind": "review_board",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      },
+      {
+        "path": "clients/outboundtribe/.build-history/boards/00d-elements.picks.json",
+        "kind": "review_board",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      },
+      {
+        "path": "clients/outboundtribe/guidelines.md",
+        "kind": "brand_guidelines",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      },
+      {
+        "path": "clients/outboundtribe/tokens.css",
+        "kind": "design_tokens",
+        "sourceAuthority": "co_created",
+        "confidence": "approved",
+        "surface": "all",
+        "freshness": "current"
+      }
+    ]
+  },
+  "identity": {
+    "positioning": "Outbound that leaves you richer. The research, the lists and the relationships stay yours, so the work keeps paying after we stop.",
+    "essence": "Outbound that leaves you richer.",
+    "tagline": "We build the engine. You own the pipeline.",
+    "personalityTraits": [
+      "friendly",
+      "relaxed",
+      "loyal"
+    ],
+    "cta": "Join the tribe"
+  },
+  "images": {
+    "themes": {
+      "glyph": "●",
+      "title": "No photos",
+      "subjects": [
+        "the tribe element",
+        "colour fields",
+        "big type"
+      ],
+      "treatment": "navy and paper grounds, red as the only colour",
+      "key": "no-photos"
+    }
+  },
+  "motif": {
+    "name": "dot-trail",
+    "rationale": "The mark's three discs reduced to rhythm (00c M2): three dots growing forward. Placed under titles as a divider (00d D2). Its larger sibling is the formation (00d E1): a V of dots with the red one leading, the crew going out together.",
+    "files": {
+      "primary": "assets/svg/motif-dot-trail.svg",
+      "primaryNavy": "assets/svg/motif-dot-trail-navy.svg",
+      "primaryWhite": "assets/svg/motif-dot-trail-white.svg",
+      "divider": "assets/svg/divider-full.svg",
+      "dividerWhite": "assets/svg/divider-full-white.svg",
+      "dividerShort": "assets/svg/divider-short.svg",
+      "formation": "assets/svg/motif-formation.svg",
+      "formationWhite": "assets/svg/motif-formation-white.svg",
+      "patternTile": "assets/svg/pattern-tile.svg",
+      "patternTileNavy": "assets/svg/pattern-tile-navy.svg"
+    },
+    "rules": {
+      "dotRadii": "3 / 5 / 7 (ratio 1 : 1.67 : 2.33), centres 10 apart then 13",
+      "direction": "always grows left to right (forward); never mirrored or rotated",
+      "colorRules": "trail red on every ground, like the mark; one-colour navy or white only where the surface is one-colour. Formation: red lead dot, followers navy on paper (14% in the tile) or white on navy (22% in the tile).",
+      "lineWeight": "1px hairline after the trail on full dividers (navy 18% / white 28%)",
+      "usageCaps": "one trail per title. The formation pattern is a texture for the navy canvas: it fills the side away from the text (--pattern-mask) or a band with no text, never behind a headline or body copy; on paper only as a quiet band. A single large formation (motif-formation) is the clean alternative for a cover."
+    },
+    "devices": {
+      "_note": "The mark's three circles at three scales (William's idea, 2026-11-17): macro = the mark cropped big (banners, card fronts); tile = the formation pattern; micro = the dot trail (three growing dots), drawn as text glyphs in email; formation = the V with the red lead. Read by brand-builder scripts/brand_devices.py.",
+      "macro": {
+        "svg": "logos/mark.svg",
+        "onDark": "logos/mark.svg"
+      },
+      "tile": {
+        "svg": "assets/svg/pattern-tile.svg",
+        "onDark": "assets/svg/pattern-tile-navy.svg"
+      },
+      "micro": {
+        "svg": "assets/svg/motif-dot-trail.svg",
+        "onDark": "assets/svg/motif-dot-trail.svg",
+        "glyphs": [
+          {
+            "char": "●",
+            "size": 7
+          },
+          {
+            "char": "●",
+            "size": 10
+          },
+          {
+            "char": "●",
+            "size": 14
+          }
+        ]
+      },
+      "formation": {
+        "svg": "assets/svg/motif-formation.svg"
+      }
+    }
+  },
+  "charts": {
+    "palette": {
+      "categorical": [
+        "#222832",
+        "#1F6F6B",
+        "#9A7B52",
+        "#4F6B88",
+        "#6B7280"
+      ],
+      "sequential": [
+        "#E3EFEE",
+        "#A9CFCB",
+        "#5FA39E",
+        "#1F6F6B",
+        "#134542"
+      ],
+      "diverging": [
+        "#B42318",
+        "#E7897F",
+        "#F7F5F1",
+        "#8FC0BB",
+        "#1F6F6B"
+      ],
+      "sentiment": {
+        "positive": "#2E7D4F",
+        "negative": "#B42318",
+        "neutral": "#6B7280"
+      }
+    },
+    "font": {
+      "family": "Poppins",
+      "size": 12
+    },
+    "grid": {
+      "color": "#E2DED6",
+      "width": 1
+    },
+    "highlight": "#EE2E24",
+    "muted": "#CDBA9A"
+  },
+  "plotly": {
+    "categoricalPalette": [
+      "#222832",
+      "#1F6F6B",
+      "#9A7B52",
+      "#4F6B88",
+      "#6B7280"
+    ],
+    "gridColor": "#E2DED6",
+    "secondaryTextColor": "#656A73",
+    "titleFontSize": 18,
+    "axisFontSize": 12,
+    "legendFontSize": 12,
+    "defaultHeight": 420,
+    "margins": {
+      "top": 56,
+      "bottom": 48,
+      "left": 56,
+      "right": 24
+    }
+  },
+  "formatting": {
+    "headingThreshold": 24,
+    "accentCycleColors": [
+      "primary",
+      "secondary",
+      "primaryAlt"
+    ],
+    "autoContrastText": true
+  },
+  "document": {
+    "paperSize": "A4",
+    "orientation": "portrait",
+    "margins": {
+      "top": "0.9in",
+      "bottom": "0.9in",
+      "left": "0.9in",
+      "right": "0.9in"
+    },
+    "header": {
+      "content": "Outbound Tribe",
+      "logo": true
+    },
+    "footer": {
+      "content": "Outbound Tribe · powered by Stromy",
+      "pageNumbers": true
+    },
+    "headingColor": "primary",
+    "tableHeaderColor": "primary",
+    "template": {
+      "styleSpec": "templates/docx/styles.spec.json",
+      "letterheadSpec": "templates/docx/letterhead.spec.json"
+    },
+    "masters": {
+      "default": {
+        "html": "templates/pdf/cover.html",
+        "divider": "templates/pdf/section-divider.html",
+        "footer": {
+          "left": "{{BRAND_NAME}}",
+          "center": "{{CONFIDENTIALITY}}"
+        },
+        "pageNumbers": {
+          "format": "{{page}} / {{pages}}",
+          "position": "bottom-right"
+        },
+        "note": "Migrated from templates/pdf/ (ORG-508, ORG-PLAN-598 B2): cover and divider shells as authored; the old Playwright footer.html is now static margin-box text plus folios."
+      }
+    }
+  },
+  "presentation": {
+    "aspectRatio": "16:9",
+    "defaultTheme": "light",
+    "slideMargin": "60pt",
+    "titleMargin": "48pt",
+    "contentMargin": "24pt"
+  },
+  "templates": {
+    "pptx": {
+      "cover": "templates/pptx/cover.html",
+      "section-divider": "templates/pptx/section-divider.html",
+      "content": "templates/pptx/content.html",
+      "closing": "templates/pptx/closing.html",
+      "footer-bar": "templates/pptx/footer-bar.html"
+    },
+    "pdf": {
+      "cover": "templates/pdf/cover.html",
+      "section-divider": "templates/pdf/section-divider.html",
+      "footer": "templates/pdf/footer.html"
+    },
+    "html": {
+      "signature": "templates/html/signatures/zach/badge.fragment.html"
+    }
+  }
+}

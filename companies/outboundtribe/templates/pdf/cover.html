@@ -1,0 +1,42 @@
+<!--
+  Outbound Tribe · PDF cover. Placeholders follow clients/_default/templates/pdf.
+  No photography (00d P1): {{HERO_URL}} is accepted but not shown; the navy canvas
+  and the formation (kept off the text side) carry the page.
+-->
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+{{TOKENS_CSS}}
+{{FONT_FACES}}
+@page { size: A4; margin: 0; }
+html, body { margin: 0; padding: 0; }
+body { width: 210mm; height: 297mm; position: relative; overflow: hidden;
+       background: var(--canvas-bg); color: var(--canvas-fg); font-family: var(--font-body); }
+body::before { content: ''; position: absolute; inset: 0; background: url('data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22220%22%20height%3D%22160%22%20viewBox%3D%220%200%20220%20160%22%3E%3Ccircle%20cx%3D%2290.0%22%20cy%3D%2250.0%22%20r%3D%225%22%20fill%3D%22%23EE2E24%22%20fill-opacity%3D%221%22%2F%3E%3Ccircle%20cx%3D%2274.0%22%20cy%3D%2239.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2274.0%22%20cy%3D%2261.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2258.0%22%20cy%3D%2228.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2258.0%22%20cy%3D%2272.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2242.0%22%20cy%3D%2217.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%2242.0%22%20cy%3D%2283.0%22%20r%3D%224%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22200.0%22%20cy%3D%22130.0%22%20r%3D%224.0%22%20fill%3D%22%23EE2E24%22%20fill-opacity%3D%221%22%2F%3E%3Ccircle%20cx%3D%22187.2%22%20cy%3D%22121.2%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22187.2%22%20cy%3D%22138.8%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22174.4%22%20cy%3D%22112.4%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22174.4%22%20cy%3D%22147.6%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22161.6%22%20cy%3D%22103.6%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3Ccircle%20cx%3D%22161.6%22%20cy%3D%22156.4%22%20r%3D%223.2%22%20fill%3D%22%23FFFFFF%22%20fill-opacity%3D%220.22%22%2F%3E%3C%2Fsvg%3E') repeat; background-size: 44mm 32mm;
+               -webkit-mask-image: linear-gradient(90deg, transparent 0, transparent 38%, #000 78%), linear-gradient(180deg, #000 0, #000 42%, transparent 68%); -webkit-mask-composite: source-in;
+               mask-image: linear-gradient(90deg, transparent 0, transparent 38%, #000 78%), linear-gradient(180deg, #000 0, #000 42%, transparent 68%); mask-composite: intersect; }
+.label { font-family: var(--font-label); font-weight: 600; font-size: 9pt; letter-spacing: var(--tracking-label);
+         text-transform: uppercase; color: var(--accent-text); }
+.hero { display: none; }
+.logo { position: absolute; top: 18mm; left: 18mm; z-index: 1; }
+.logo img { height: 34pt; }
+.block { position: absolute; bottom: 34mm; left: 18mm; right: 18mm; z-index: 1; }
+h1 { font-family: var(--font-heading); font-weight: 600; font-size: 40pt; line-height: 1.1; margin: 12pt 0 0; max-width: 80%; }
+.subtitle { font-size: 13pt; line-height: 1.45; color: #E4E6EA; max-width: 70%; margin-top: 14pt; }
+.meta { position: absolute; bottom: 14mm; left: 18mm; right: 18mm; z-index: 1; display: flex;
+        justify-content: space-between; font-size: 8pt; color: #B9BDC4; }
+</style>
+</head>
+<body>
+  <img class="hero" src="{{HERO_URL}}" alt="">
+  <div class="logo"><img src="{{LOGO_URL}}" alt="Outbound Tribe"></div>
+  <div class="block">
+    <div class="label">{{OVERLINE}}</div>
+    <h1>{{TITLE}}</h1>
+    <p class="subtitle">{{SUBTITLE}}</p>
+  </div>
+  <div class="meta"><span>{{META_LEFT}}</span><span>{{META_MID}}</span><span>{{META_RIGHT}}</span></div>
+</body>
+</html>

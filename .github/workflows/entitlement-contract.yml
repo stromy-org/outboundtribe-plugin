@@ -1,0 +1,22 @@
+name: entitlement-contract
+
+# Thin caller for the public-plugin entitlement check (ORG-PLAN-413 B3PA).
+# The PR runs the base branch's copy. Pin changes need operator review because
+# the verifier rejects PRs that edit this protected caller.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: entitlement-contract-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  entitlement-contract:
+    uses: stromy-org/plugin-contract-check/.github/workflows/entitlement-contract.yml@bfeac540d2d6859bc7ab47a2bf85fe980cfe75bc
+    with:
+      verifier_sha: bfeac540d2d6859bc7ab47a2bf85fe980cfe75bc

@@ -1,0 +1,11 @@
+{
+  "version": "1.0.0",
+  "additional_banned_phrases": [
+    "Belgian-style",
+    "localisation",
+    "multi-market",
+    "one size fits all"
+  ],
+  "additional_banned_substrings": [],
+  "notes": "Outbound Tribe L2 from brand board 00c-review (V6, approved): avoid-words."
+}

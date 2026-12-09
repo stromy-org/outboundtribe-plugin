@@ -1,0 +1,7 @@
+{
+  "name": "outboundtribe",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Claude Code plugin for Outbound Tribe branded deliverables",
+  "dependencies": {}
+}

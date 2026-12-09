@@ -1,0 +1,28 @@
+# Changes here will be overwritten by Copier; DO NOT edit manually.
+_commit: v1.13.0
+_src_path: gh:stromy-org/claude-plugin-template
+author_name: William Masquelier
+client_name: Outbound Tribe
+client_slug: outboundtribe
+description: Claude Code plugin for Outbound Tribe branded deliverables
+display_name: Outbound Tribe
+enable_stromy_format: true
+github_org: stromy-org
+include_mcp: false
+include_node: true
+include_python: true
+marketplace_slug: outboundtribe-marketplace
+mcp_servers:
+-   connector: true
+    name: asset-broker
+    transport: http
+    url: https://asset-broker-mcp.redbeach-6781a121.northeurope.azurecontainerapps.io/mcp
+-   connector: true
+    name: toolkit
+    transport: http
+    url: https://toolkit-mcp.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp
+plugin_name: Outbound Tribe Deliverables
+plugin_slug: outboundtribe
+provider_targets: claude
+repo_slug: outboundtribe-plugin
+version: 0.1.0
