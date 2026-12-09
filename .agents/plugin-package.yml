@@ -19,10 +19,81 @@ identity:
   repository: https://github.com/stromy-org/outboundtribe-plugin
   license: UNLICENSED
   keywords: []
-targets: ["claude"]
-portable_capabilities: {}
+targets:
+- claude
+portable_capabilities:
+  plugin-workflows:
+    summary: Workflows authored for this plugin and shipped inside it
+    skills:
+    - getting-started
+  asset-broker-workflows:
+    summary: Workflows on the asset-broker MCP
+    skills:
+    - asset-editor
+    - asset-feedback
+    - asset-guide
+    - asset-workspace-setup
+    mcp_servers:
+    - asset-broker
+  branded-deliverables:
+    summary: Branded documents, decks, charts, diagrams and video rendered server-side in the client's
+      brand
+    skills:
+    - format-prepare-document
+    - format-html-hd
+    - format-pptx
+    - format-docx
+    - format-pdf
+    - format-pdf-hd
+    - format-xlsx
+    - format-diagram
+    - format-chart
+    - format-motion
+    - format-video-hd
+    - format-guide
+    - format-i18n
+    mcp_servers:
+    - stromy-format
+  toolkit-workflows:
+    summary: Workflows on the toolkit MCP
+    skills:
+    - kit-prospect-contact
+    mcp_servers:
+    - toolkit
 skills:
-  include: []
+  include:
+  - getting-started
+  - asset-editor
+  - asset-feedback
+  - format-prepare-document
+  - format-html-hd
+  - format-pptx
+  - format-docx
+  - format-pdf
+  - format-pdf-hd
+  - format-xlsx
+  - format-diagram
+  - format-chart
+  - format-motion
+  - format-video-hd
+  - format-guide
+  - format-i18n
+  - asset-guide
+  - asset-workspace-setup
+  - kit-prospect-contact
+  provider_extras:
+  - skill: format-workspace-cowork
+    providers:
+    - claude
+    capability: cowork-workspace
+    reason: Co-edits SharePoint workspace artifacts through workspace-scoped tools that exist only in
+      a Cowork workspace session.
+  - skill: format-workspace-memory
+    providers:
+    - claude
+    capability: cowork-workspace
+    reason: Reads and writes the client's SharePoint workspace record through workspace-scoped tools that
+      exist only in a Cowork workspace session.
 marketplace:
   name: outboundtribe-marketplace
   repository: https://github.com/stromy-org/outboundtribe-marketplace
