@@ -1,0 +1,273 @@
+{
+  "version": "1.0",
+  "fonts": [
+    {
+      "family": "Poppins",
+      "weight": 700,
+      "style": "normal",
+      "sha256": "983676516167748b74de6f4771fb384c664fd913acb8b471122ecacf5da5ea6c",
+      "mime": "font/ttf",
+      "name": "Poppins-Bold.ttf"
+    },
+    {
+      "family": "Poppins",
+      "weight": 400,
+      "style": "normal",
+      "sha256": "7e65201e9b79159e2300267cc885e16c8dcef2424cdfa09a29bfb0980a94a7ba",
+      "mime": "font/ttf",
+      "name": "Poppins-Regular.ttf"
+    },
+    {
+      "family": "Poppins",
+      "weight": 600,
+      "style": "normal",
+      "sha256": "d3bf1bdaf0550e83da9ac0b1d1d9fe6db086835a83aa28578e609a394b9a0286",
+      "mime": "font/ttf",
+      "name": "Poppins-SemiBold.ttf"
+    }
+  ],
+  "logos": [
+    {
+      "name": "divider-full-white.svg",
+      "sha256": "6f3daa6fa3fb5b1d85e2bfba61c57c3993ad478a3949caef48852c9363edb433",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "divider-full.svg",
+      "sha256": "9cbbb148cd10cdb1b3cd965f6fb7175b98e240d3ab1afeef67b49e1f65792293",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "divider-short.svg",
+      "sha256": "226b7932690a9356eb448d400c489e6919371c54a52d5c9864b6ce31eab10d14",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "favicon-16.png",
+      "sha256": "d9446709b50ec3cf5c59fd44bb9c1cfb57615317cac2ccab6d58b9f06b6a3243",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-180.png",
+      "sha256": "e26787770c5619cc8ba631a6aa9be33f91a8f87b32b6190c32107759fc0bb11b",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-192.png",
+      "sha256": "44136c62167a7f4261ddad08dac4884702a625efe0ba17b530e4a7053c59c0b9",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-32.png",
+      "sha256": "3a6a398f2df7337053cb2f6a7a0a247d419e6935f39bd43bc7450d89c51e5052",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-48.png",
+      "sha256": "35879f012e8ae32a9b39278756c727197383a10bb53a8e93a4eace87242596b3",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon-512.png",
+      "sha256": "40f4fa1931bcd8ae8ef4d1b017d4bbb08b8566f29862324b857871d39c04b12f",
+      "mime": "image/png"
+    },
+    {
+      "name": "favicon.svg",
+      "sha256": "c1a772d721f16e269f993e980f857775f0ff6e53159276211a8d3982ad169d0b",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-centred-white.png",
+      "sha256": "b8f7bcd0b12e0aed561e8ba1340390fdd8a8e1c30070725dd48933eb1279e237",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-centred-white.svg",
+      "sha256": "185f6019df16885696d33cf45314619cf5fbcf07612d587e8ad676eeaa9621f7",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-centred.png",
+      "sha256": "77cbcac8311213c8fc2c4ef49dcd27b32458114ba7f4f749d0005504c9f308cb",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-centred.svg",
+      "sha256": "ce6a9355c6962d5ad2fca339cecd8915b3bf369af89c3de7eaa9cf01fee58431",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-dark.png",
+      "sha256": "fa3014dbe5055ab8a76b687863fbf00ca0d562422c4f45a9b557ceb95d1b8c64",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-dark.svg",
+      "sha256": "8dff4066b1db83215855a8bda2c9c260264409ffb0ee9909f08ec318c28132da",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-horizontal-white.png",
+      "sha256": "21115507659742c06c668bef820e1b147755e792059f60cd463d6edb3bddc5fa",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-horizontal-white.svg",
+      "sha256": "5e5ea8bf6c415613c1b6c2f4c5b4dc8c2b11fe71043e816f887fdc8ced2125a4",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-horizontal.png",
+      "sha256": "04d2119277978faf3378c4a6930312def0d5727f602f25d562c9e43978c330c6",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-horizontal.svg",
+      "sha256": "18b8d9b6533b251aa79604759ee31593a3b7a50dbfcb01ca27fc04d14f162e5a",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-mono-white.png",
+      "sha256": "d9f76f4cf63b579ecbc73b74f4fb189fae1e251dbbf7aaa81b79bb9e32c9d6a9",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-mono-white.svg",
+      "sha256": "92b067d451d6fdf639b6f86f2ec9889437a70472543c7c40bbf445edaf9a015c",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-mono.png",
+      "sha256": "c0746a3877e373905fe23f560f5f1923646c546316f825b5f00aa561ef2eb077",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-mono.svg",
+      "sha256": "ca8024beabfa3c8ecca15a2c74f9a1069d9f086b83fca10dcb65a6f8c252bd45",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-trailing-white.png",
+      "sha256": "a67a28b8c26aa98ddeb11f6cec1320c0ae91d3938fe373d0e71a47b3bca690d1",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-trailing-white.svg",
+      "sha256": "c65927a2cddc0afe553841c695c264cab78954e72c9db0220daf10243f5e2ff0",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-trailing.png",
+      "sha256": "2ddc9a15f16c6db5232a4f9915d05204522d5c689ee84bd58e9c650a4631c313",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-trailing.svg",
+      "sha256": "7bb85a1637298d1fbb48512e37e8f668302dc40b84f99dedff39db79914b0664",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo-white.png",
+      "sha256": "6babcedd039b30fc706cc2e815c03b5355e558d0c5fc5d4057c9409177d9282e",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo-white.svg",
+      "sha256": "33d9feab7cebc80c052a058e1913d601bf0efeec4e6eae630b9f50867574cd51",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "logo.png",
+      "sha256": "6f1fcec351ffeb373257e5a7694f2b8b958016c923c49837c88ae83608f31570",
+      "mime": "image/png"
+    },
+    {
+      "name": "logo.svg",
+      "sha256": "a8fbd716a59338b64adcf2aff58aeb2c60e3fceefffcc5f2a6c1111c8438840f",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "mark-white.png",
+      "sha256": "9979d6655845753fa682d1d5a6a6e97309b9132b92ac52944a31974db63e8836",
+      "mime": "image/png"
+    },
+    {
+      "name": "mark-white.svg",
+      "sha256": "9fdf6b2ab79506c6723b253c5b6f404351922ed529e08539f9701eeaca57bb52",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "mark.png",
+      "sha256": "0d13b1b4660991758c60d87cc34147450dc3744c1bb75fced04c26a9e935af47",
+      "mime": "image/png"
+    },
+    {
+      "name": "mark.svg",
+      "sha256": "05f26a32ad92e716bf6aec3c31a5e749df451aefc171b5536ae7ce0d38b94cfe",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "motif-dot-trail-navy.svg",
+      "sha256": "8677ce575ff4569f8329cb0ca37892cbb27af95dbc58eab2d735c084c618784b",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "motif-dot-trail-white.svg",
+      "sha256": "e01da3fc057e0357f3b736664e5cee35fe141c1b140c489631b68989308d325b",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "motif-dot-trail.svg",
+      "sha256": "04014a3a8898c1d275240913b0124d0f4cd558dc07289fca4ac9a5fd45ae06eb",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "motif-formation-white.svg",
+      "sha256": "9be5d0a35811dcc2dd4529cc79ae35171b86b4091747270f9577b6fd45af216a",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "motif-formation.svg",
+      "sha256": "32b9a9e20bfbce08ce3091261d327ef8ce7309315f925c2f70a9fdbe109204d4",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "pattern-tile-navy.svg",
+      "sha256": "b708f69955a2b7bbbbe018ee0e6b89032464ca55847c15078f7ec85b29cc2ea0",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "pattern-tile.svg",
+      "sha256": "6333f1e903114418f7ee4b4285e38fff79966b9018f89c05fbf0ffd39636befe",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "wordmark-white.png",
+      "sha256": "91d929786d31493c3204c116e27ac8ad821047c86f8a675a546d33186dd22b2e",
+      "mime": "image/png"
+    },
+    {
+      "name": "wordmark-white.svg",
+      "sha256": "b37ad4cbb003560743cf8ced308bc99ac95d1e87cf5ac39a967e69d48a3a213b",
+      "mime": "image/svg+xml"
+    },
+    {
+      "name": "wordmark.png",
+      "sha256": "c555cfbc441d4aad55a3765fbb221464823a5018fd762b8485187bfc5e220f67",
+      "mime": "image/png"
+    },
+    {
+      "name": "wordmark.svg",
+      "sha256": "12ad62c615d71d043d8d8d67a993bd06511a9d42d404262cad1b589f4f300a0c",
+      "mime": "image/svg+xml"
+    }
+  ],
+  "images": [],
+  "templates": [],
+  "brand_context": {
+    "sha256": "d35436538592c33668eb4b2da6d37f8cea04637251736430eb3b053be2143bf6",
+    "mime": "application/json",
+    "bytes": 46327
+  }
+}
