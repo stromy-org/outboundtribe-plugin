@@ -1,0 +1,57 @@
+<!--
+  Outbound Tribe · cover (1920×1080, 16:9). Visible frame only; the slide body is
+  composed at render time. Anchors and placeholders follow clients/_default/templates.
+  Reads tokens.css; no photography (00d P1): image anchors stay, hidden.
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Outbound Tribe · cover</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../tokens.css">
+<style>
+  html, body { margin: 0; padding: 0; }
+  body { width: 1920px; height: 1080px; position: relative; overflow: hidden;
+         font-family: var(--font-body); }
+  .hidden-anchor { display: none; }
+  .label { font-family: var(--font-label); font-weight: 600; font-size: 20pt;
+           letter-spacing: var(--tracking-label); text-transform: uppercase; }
+  .trail { display: block; width: 68px; height: 32px; margin-top: 28px;
+    background:
+      radial-gradient(circle at 6px 16px, var(--motif-color) 5.2px, transparent 6.4px),
+      radial-gradient(circle at 26px 16px, var(--motif-color) 9.2px, transparent 10.4px),
+      radial-gradient(circle at 52px 16px, var(--motif-color) 13.2px, transparent 14.4px); }
+  .canvas { background: var(--canvas-bg); color: var(--canvas-fg); }
+  .canvas::before { content: ''; position: absolute; inset: 0;
+    background: url('../../assets/svg/pattern-tile-navy.svg') repeat; background-size: 330px 240px;
+    -webkit-mask-image: var(--pattern-mask); mask-image: var(--pattern-mask); }
+
+  .cover-content { position: absolute; left: 120px; right: 760px; bottom: 150px; z-index: 2; }
+  .cover-eyebrow { color: var(--accent-text); margin-bottom: 28px; }
+  .cover-title { font-family: var(--font-heading); font-weight: 600; font-size: 88pt; line-height: 1.08;
+                 letter-spacing: -0.01em; margin: 0; }
+  .cover-subtitle { font-size: 26pt; line-height: 1.4; color: #E4E6EA; margin: 32px 0 0; max-width: 960px; }
+  .cover-logo { position: absolute; top: 88px; left: 120px; height: 88px; z-index: 2; }
+  .cover-footer { position: absolute; bottom: 64px; left: 120px; right: 120px; z-index: 2;
+                  font-size: 14pt; color: #B9BDC4; display: flex; justify-content: space-between; }
+
+</style>
+</head>
+<body class="canvas">
+  <div class="hidden-anchor" data-anchor="cover.heroImage"></div>
+  <div class="hidden-anchor" data-anchor="cover.overlay"></div>
+  <img class="cover-logo" data-anchor="cover.logo" src="../../logos/logo-white.svg" alt="Outbound Tribe">
+  <div class="cover-content">
+    <div class="label cover-eyebrow" data-anchor="cover.eyebrow"></div>
+    <h1 class="cover-title" data-anchor="cover.title"></h1>
+    <p class="cover-subtitle" data-anchor="cover.subtitle"></p>
+  </div>
+  <div class="cover-footer">
+    <span>{{confidentiality.text}}</span>
+    <span data-anchor="cover.footerRight">{{deck.coverFooter}}</span>
+  </div>
+</body>
+</html>

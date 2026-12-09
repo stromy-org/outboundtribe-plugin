@@ -1,0 +1,29 @@
+{
+  "brand": "outboundtribe",
+  "brandVersion": "1.0",
+  "generated": "2026-11-18",
+  "copy": {
+    "headline": "We build the engine. You own the pipeline.",
+    "statement": "We build the engine. You own the pipeline.",
+    "overline": "Managed B2B outbound and lead generation",
+    "cta": "Join the tribe",
+    "statementItalic": false,
+    "url": "outboundtribe.com",
+    "transformation": "We build the engine. You own the pipeline.",
+    "capabilities": [
+      "Managed B2B outbound and lead generation"
+    ]
+  },
+  "headers": {
+    "mark-crop-profile": {
+      "image": null,
+      "x2": true,
+      "ground": "#222832"
+    },
+    "mark-crop-company": {
+      "image": null,
+      "x2": true,
+      "ground": "#222832"
+    }
+  }
+}
