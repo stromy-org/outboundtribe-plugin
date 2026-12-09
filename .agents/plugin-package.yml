@@ -1,0 +1,32 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/stromy-org/stromy-org/main/scripts/plugin-package.schema.json
+# CANONICAL plugin package (ORG-PLAN-165) — the ONLY authored source of this
+# plugin's identity, version, targets, skills and marketplace listing. Every
+# provider manifest (plugin.json, mcp.json, .claude-plugin/, .codex-plugin/,
+# gemini-extension.json) and the paired marketplace entry are generated from it:
+# edit here, then run from stromy-org
+#   ./scripts/sync.sh plugin-packages --write --plugin <this repo>
+# Seeded ONCE by the template and never rendered again; .copier-answers.yml is
+# template provenance, never release state. Skills are registered here
+# automatically by the stub and local-skill syncs as they are mirrored in.
+schema_version: 1
+identity:
+  name: outboundtribe
+  display_name: "Outbound Tribe"
+  version: 0.1.0
+  description: "Claude Code plugin for Outbound Tribe branded deliverables"
+  author:
+    name: stromy-org
+  repository: https://github.com/stromy-org/outboundtribe-plugin
+  license: UNLICENSED
+  keywords: []
+targets: ["claude"]
+portable_capabilities: {}
+skills:
+  include: []
+marketplace:
+  name: outboundtribe-marketplace
+  repository: https://github.com/stromy-org/outboundtribe-marketplace
+  description: "Plugin marketplace for Outbound Tribe plugins"
+  entry_description: "Claude Code plugin for Outbound Tribe branded deliverables"
+  owner:
+    name: stromy-org
