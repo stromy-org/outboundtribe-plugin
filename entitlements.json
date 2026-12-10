@@ -3,13 +3,14 @@
   "entitled": [
     "asset-broker",
     "asset-broker-mcp",
+    "ms365",
     "stromy-format",
     "toolkit",
     "toolkit-mcp"
   ],
-  "generated_at": "2026-12-09T16:46:26Z",
-  "parent_sha": "ac278528a5eaea84cb703a923b10f7e57672ab0f",
+  "generated_at": "2026-12-10T17:26:25Z",
+  "parent_sha": "7fc21640ace5c277af5bf64da58166df824512e4",
   "repo": "stromy-org/outboundtribe-plugin",
   "schema": 1,
-  "seq": 1
+  "seq": 2
 }
