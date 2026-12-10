@@ -12,7 +12,7 @@ schema_version: 1
 identity:
   name: outboundtribe
   display_name: "Outbound Tribe"
-  version: 0.1.0
+  version: 0.1.1
   description: "Claude Code plugin for Outbound Tribe branded deliverables"
   author:
     name: stromy-org
