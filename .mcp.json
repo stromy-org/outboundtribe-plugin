@@ -14,18 +14,8 @@
       "url": "https://toolkit-mcp.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp"
     },
     "ms365": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@softeria/ms-365-mcp-server@0.146.1",
-        "--org-mode",
-        "--auth-browser",
-        "--enabled-tools",
-        "^(list-mail-messages|list-mail-folder-messages|list-mail-folders|list-mail-child-folders|get-mail-message|list-mail-attachments|create-draft-email|create-reply-draft|create-reply-all-draft|create-forward-draft|update-mail-message|move-mail-message|add-mail-attachment|create-mail-folder|create-mail-child-folder|get-mailbox-settings|list-outlook-categories|list-calendars|list-calendar-events|get-calendar-event|get-calendar-view|find-meeting-times|dismiss-calendar-event-reminder|snooze-calendar-event-reminder|list-outlook-contacts|get-outlook-contact|create-outlook-contact|update-outlook-contact|list-todo-task-lists|list-todo-tasks|get-todo-task|create-todo-task|update-todo-task|list-drives|get-drive-root-item|list-folder-files|get-drive-item|get-download-url|search-onedrive-files|search-sharepoint-sites|get-sharepoint-site|get-sharepoint-site-by-path|list-sharepoint-site-drives|get-sharepoint-site-drive-by-id|list-sharepoint-site-items|get-sharepoint-site-item|create-onedrive-folder|upload-file-content|create-upload-session|move-rename-onedrive-item|copy-drive-item|delete-onedrive-file|list-drive-item-versions|get-current-user)$"
-      ],
-      "env": {
-        "MS365_MCP_CLIENT_ID": "699b201d-b7ad-4828-93b6-c264a851080e"
-      }
+      "type": "http",
+      "url": "https://ms365-connector.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp"
     }
   }
 }
