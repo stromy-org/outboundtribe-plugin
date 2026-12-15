@@ -1,5 +1,5 @@
 # Changes here will be overwritten by Copier; DO NOT edit manually.
-_commit: v1.13.0
+_commit: v1.14.0
 _src_path: gh:stromy-org/claude-plugin-template
 author_name: William Masquelier
 client_name: Outbound Tribe
@@ -23,7 +23,8 @@ mcp_servers:
     url: https://toolkit-mcp.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp
 -   connector: true
     name: ms365
-    notes: 'Client mailbox profile (ORG-PLAN-820/826): the user''s own Microsoft 365, drafts only, through the hosted connector. Canonical form: stromy-org scripts/ms365_client_profile.py.'
+    notes: 'Client mailbox profile (ORG-PLAN-820/826): the user''s own Microsoft 365,
+        drafts only, through the hosted connector. Canonical form: stromy-org scripts/ms365_client_profile.py.'
     transport: http
     url: https://ms365-connector.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp
 plugin_name: Outbound Tribe Deliverables
