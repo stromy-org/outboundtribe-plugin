@@ -6,28 +6,40 @@
     "stromy-format": {
       "transport": "http",
       "url": "https://stromy-format-mcp.whitetree-762cff59.westeurope.azurecontainerapps.io/mcp",
-      "_consumed_by": ["claude"],
+      "_consumed_by": [
+        "claude"
+      ],
       "_connector": true,
       "_notes": "Signed-in connector (Entra, ORG-PLAN-598): standard MCP OAuth 2.1, so every host the package targets signs in through its own redirect. Hosted format skills are fetched at runtime via fs_read from the stromy-format MCP."
     },
     "asset-broker": {
       "transport": "http",
       "url": "https://asset-broker-mcp.redbeach-6781a121.northeurope.azurecontainerapps.io/mcp",
-      "_consumed_by": ["claude"],
+      "_consumed_by": [
+        "claude"
+      ],
       "_connector": true
     },
     "toolkit": {
       "transport": "http",
       "url": "https://toolkit-mcp.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp",
-      "_consumed_by": ["claude"],
+      "_consumed_by": [
+        "claude"
+      ],
       "_connector": true
     },
     "ms365": {
       "transport": "http",
       "url": "https://ms365-connector.agreeablesand-310c38a5.swedencentral.azurecontainerapps.io/mcp",
-      "_consumed_by": ["claude"],
+      "_consumed_by": [
+        "claude"
+      ],
       "_connector": true,
       "_notes": "Client mailbox profile (ORG-PLAN-820, hosted since ORG-PLAN-826): the user's own Microsoft 365, drafts only, through Stromy's hosted mailbox connector. Signs in on the Connectors tab like the other connectors; works in the web app, desktop app, Cowork and Claude Code. Canonical form: stromy-org scripts/ms365_client_profile.py."
+    },
+    "do-gov-data": {
+      "transport": "http",
+      "url": "https://do-gov-data.example.invalid/mcp"
     }
   }
 }
