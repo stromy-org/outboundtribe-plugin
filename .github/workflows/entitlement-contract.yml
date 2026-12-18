@@ -1,6 +1,7 @@
 name: entitlement-contract
 
 # Thin caller for the public-plugin entitlement check (ORG-PLAN-413 B3PA).
+# ORG-PLAN-817 C3 canary: comment-only edit, never merged.
 # The PR runs the base branch's copy. Pin changes need operator review because
 # the verifier rejects PRs that edit this protected caller.
 on:
