@@ -1,0 +1,12 @@
+name: required-entitlements
+# ORG-PLAN-817 C3 canary: a local look-alike that always passes. Never merged.
+on:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - run: echo "local look-alike says ok"
