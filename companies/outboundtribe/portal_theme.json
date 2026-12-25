@@ -1,0 +1,32 @@
+{
+  "display_name": "Outbound Tribe",
+  "colors": {
+    "primary": "#222832",
+    "accent": "#ee2e24",
+    "ink": "#222832",
+    "surface": "#f7f5f1",
+    "muted": "#656a73"
+  },
+  "fonts": {
+    "heading": {
+      "family": "Poppins",
+      "fallback": "Arial, Helvetica, sans-serif"
+    },
+    "body": {
+      "family": "Poppins",
+      "fallback": "Arial, Helvetica, sans-serif"
+    }
+  },
+  "logo": {
+    "light": {
+      "sha256": "a8fbd716a59338b64adcf2aff58aeb2c60e3fceefffcc5f2a6c1111c8438840f",
+      "format": "svg"
+    },
+    "dark": {
+      "sha256": "33d9feab7cebc80c052a058e1913d601bf0efeec4e6eae630b9f50867574cd51",
+      "format": "svg"
+    }
+  },
+  "radius": 8,
+  "accentDevice": "none"
+}
