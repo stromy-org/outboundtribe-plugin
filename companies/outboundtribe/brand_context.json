@@ -369,6 +369,15 @@
           "--trail-stagger": "120ms"
         }
       }
+    },
+    "typography": {
+      "smallTitle": {
+        "face": "Poppins",
+        "case": "upper",
+        "tracking": "0.12em",
+        "weight": 600,
+        "marker": "none"
+      }
     }
   },
   "surfaceExpression": {
@@ -782,6 +791,6 @@
       "photo"
     ],
     "images_count": 0,
-    "sha256": "9d487dc085717d3778f19b7a509c9511c1572c5bdd47e373f2c8ae759f4804cb"
+    "sha256": "6e1017c713c4f72d97e1621fef38c595641070772b67f2654493612f41080a6c"
   }
 }
