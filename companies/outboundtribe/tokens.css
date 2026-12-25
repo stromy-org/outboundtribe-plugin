@@ -266,3 +266,18 @@
   *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; }
   .card:hover { transform: none; }
 }
+
+/* style tokens: generated from style_profile by brand_compile.py, never edited here */
+:root {
+  --style-radius-sm: 4px;
+  --style-radius-md: 8px;
+  --style-radius-lg: 12px;
+  --style-rule-weight: 1px;
+  --style-rule-style: solid;
+  --style-space-step: 8px;
+  --style-type-scale: 1.2;
+  --style-heading-weight: 600;
+  --style-heading-case: none;
+  --style-heading-tracking: 0em;
+  --style-shadow: 0 8px 24px #22283214;
+}
