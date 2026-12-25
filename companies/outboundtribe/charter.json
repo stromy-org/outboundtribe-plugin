@@ -594,7 +594,6 @@
   },
   "presentation": {
     "aspectRatio": "16:9",
-    "defaultTheme": "light",
     "slideMargin": "60pt",
     "titleMargin": "48pt",
     "contentMargin": "24pt"

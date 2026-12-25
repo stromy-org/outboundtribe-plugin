@@ -266,8 +266,8 @@
   "images": [],
   "templates": [],
   "brand_context": {
-    "sha256": "0308a5949c4d31afb284cbe0bc399fed6edc8002fd59e33691e3c96a63af10b3",
+    "sha256": "cb616b4bee85dfd00b5d85effc7d366dc460d7f6223a36390b372f930fb12e4f",
     "mime": "application/json",
-    "bytes": 77608
+    "bytes": 77579
   }
 }
