@@ -614,5 +614,8 @@
     "html": {
       "signature": "templates/html/signatures/zach/badge.fragment.html"
     }
-  }
+  },
+  "decidedDefault": [
+    {"token": "--radius-sm", "reason": "guidelines.md gives buttons 4px corners."}
+  ]
 }
